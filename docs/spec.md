@@ -8,6 +8,10 @@ The project is maintained as one repository containing three independently insta
 
 **Target game:** *Final Fantasy Tactics: The Ivalice Chronicles*.
 
+**Mod manager and loader compatibility:** All three packages must be installable through Reloaded-II and compatible with the FFTIVC utility mod loader. Prefer its supported asset and table-editing mechanisms; add custom runtime hooks only when a required gameplay change cannot be expressed through them.
+
+**Software architecture:** Use a modular monolith in one solution, with shared domain/application/contracts, three independently packaged job modules, and adapters isolating Reloaded-II and FFTIVC integration. See [`software-architecture.md`](software-architecture.md). Do not assume runtime plugin discovery; each installable package must compose its modules explicitly.
+
 ## Mod rosters
 
 - **Special Jobs:** Holy Knight, Templar, Divine Knight, Dragonkin, Sword Saint, Skyseer, and Netherseer.

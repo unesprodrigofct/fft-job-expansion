@@ -1,3 +1,6 @@
+using JobExpansion.Adapters.Json;
+using JobExpansion.Plugins.Special;
+using JobExpansion.Services;
 using Reloaded.Mod.Interfaces;
 using Reloaded.Mod.Interfaces.Internal;
 
@@ -11,7 +14,11 @@ public sealed class Startup : IMod
     {
         var loader = (IModLoader)loaderApi;
         var logger = (ILogger)loader.GetLogger();
-        _mod = new Mod(logger, (IModConfig)modConfig);
+        var definitionsDirectory = Path.Combine(AppContext.BaseDirectory, "JobDefinitions");
+        var repository = new JsonJobDefinitionRepository(definitionsDirectory);
+        var service = new JobDefinitionService(repository);
+        var module = new SpecialJobsModule();
+        _mod = new Mod(logger, (IModConfig)modConfig, service, module);
     }
 
     public void Suspend() => _mod?.Suspend();

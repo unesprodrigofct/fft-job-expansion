@@ -13,12 +13,16 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Reloaded.Memory" Version="9.4.3" />
-    <PackageReference Include="Reloaded.Memory.Sigscan" Version="3.1.9" />
-    <PackageReference Include="Reloaded.Memory.Sigscan.Definitions" Version="1.1.1" />
-    <PackageReference Include="Reloaded.Memory.SigScan.ReloadedII.Interfaces" Version="1.2.0" />
     <PackageReference Include="Reloaded.Mod.Interfaces" Version="2.4.0" ExcludeAssets="runtime" />
-    <PackageReference Include="Reloaded.SharedLib.Hooks" Version="1.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../../src/JobExpansion.Domain/JobExpansion.Domain.csproj" />
+    <ProjectReference Include="../../../src/JobExpansion.Core/JobExpansion.Core.csproj" />
+    <ProjectReference Include="../../../src/JobExpansion.Repositories/JobExpansion.Repositories.csproj" />
+    <ProjectReference Include="../../../src/JobExpansion.Services/JobExpansion.Services.csproj" />
+    <ProjectReference Include="../../../src/JobExpansion.Adapters.Json/JobExpansion.Adapters.Json.csproj" />
+    <ProjectReference Include="../../../src/JobExpansion.Plugins.Special/JobExpansion.Plugins.Special.csproj" />
   </ItemGroup>
 
   <ItemGroup>

@@ -4,6 +4,8 @@
 
 Special Jobs, Enemy Jobs, and Guest Jobs are separate mod packages maintained in this repository. Each package should be independently installable and releasable.
 
+All packages target Reloaded-II and must declare the FFTIVC utility mod loader as a dependency. Prefer its supported table merging and asset override features over package-specific executable hooks or signature scans. First verify that the job data and unlock logic needed by this project are exposed; if not, investigate extending the shared loader or using its supported modding API before adding custom runtime patches.
+
 ## Same-named jobs across packages
 
 Ark Knight and Fell Knight are included in both Enemy Jobs and Guest Jobs as separate implementations. They may have different references, abilities, unlock requirements, and appearance assets.
@@ -17,4 +19,4 @@ Before release, test each package individually and all supported combinations to
 - Document any load order, dependency, or incompatibility requirements.
 - Keep package-specific variants distinct where the game and modding tools allow it.
 
-The target game version and modding toolchain are not yet selected, so implementation-specific compatibility behavior remains open.
+The target game is *Final Fantasy Tactics: The Ivalice Chronicles*. Validate behavior against Enhanced and Classic modes as applicable, and record loader/game build requirements. Runtime signature scanning is a fallback for features the shared loader cannot expose, not the default integration strategy.
