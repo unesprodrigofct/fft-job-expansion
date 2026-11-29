@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "jobKey": "divine-knight",
+  "displayName": "Divine Knight",
+  "sourceCharacter": "Meliadoul Tengille",
+  "sourceCommand": "Unyielding Blade",
+  "targetJobId": null,
+  "commandAbilities": [],
+  "abilitiesVerifiedInTargetBuild": false,
+  "reactionAbilities": [],
+  "supportAbilities": [],
+  "movementAbilities": [],
+  "unlockRequirements": [
+    {
+      "job": "Knight",
+      "jobLevel": 8
+    },
+    {
+      "job": "Geomancer",
+      "jobLevel": 8
+    }
+  ]
+}

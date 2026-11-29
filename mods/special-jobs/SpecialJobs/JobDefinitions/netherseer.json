@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "jobKey": "netherseer",
+  "displayName": "Netherseer",
+  "sourceCharacter": "Marach Galthena",
+  "sourceCommand": "Nether Mantra",
+  "targetJobId": null,
+  "commandAbilities": [],
+  "abilitiesVerifiedInTargetBuild": false,
+  "reactionAbilities": [],
+  "supportAbilities": [],
+  "movementAbilities": [],
+  "unlockRequirements": [
+    {
+      "job": "Black Mage",
+      "jobLevel": 8
+    },
+    {
+      "job": "Time Mage",
+      "jobLevel": 8
+    },
+    {
+      "job": "Summoner",
+      "jobLevel": 8
+    }
+  ]
+}

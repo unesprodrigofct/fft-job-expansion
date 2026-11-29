@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "jobKey": "templar",
+  "displayName": "Templar",
+  "sourceCharacter": "Beowulf Cadmus",
+  "sourceCommand": "Spellblade",
+  "targetJobId": null,
+  "commandAbilities": [
+    "Blind",
+    "Syphon",
+    "Drain",
+    "Faith",
+    "Doubt",
+    "Zombie",
+    "Silence",
+    "Berserk",
+    "Chicken",
+    "Confuse",
+    "Dispel",
+    "Disable",
+    "Sleep",
+    "Break",
+    "Vengeance"
+  ],
+  "abilitiesVerifiedInTargetBuild": false,
+  "reactionAbilities": [
+    "Counter Tackle"
+  ],
+  "supportAbilities": [
+    "Equip Axes",
+    "Beastmaster",
+    "Evasive Stance",
+    "JP Boost"
+  ],
+  "movementAbilities": [
+    "Movement +1"
+  ],
+  "unlockRequirements": [
+    {
+      "job": "Knight",
+      "jobLevel": 8
+    },
+    {
+      "job": "Mystic",
+      "jobLevel": 8
+    }
+  ]
+}

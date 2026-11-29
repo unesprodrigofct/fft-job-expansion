@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "jobKey": "sword-saint",
+  "displayName": "Sword Saint",
+  "sourceCharacter": "Cidolfus Orlandeau",
+  "sourceCommand": "Swordplay",
+  "targetJobId": null,
+  "commandAbilities": [],
+  "abilitiesVerifiedInTargetBuild": false,
+  "reactionAbilities": [],
+  "supportAbilities": [],
+  "movementAbilities": [],
+  "unlockRequirements": [
+    {
+      "job": "Knight",
+      "jobLevel": 8
+    },
+    {
+      "job": "Holy Knight",
+      "jobLevel": 5
+    },
+    {
+      "job": "Divine Knight",
+      "jobLevel": 5
+    },
+    {
+      "job": "Samurai",
+      "jobLevel": 8
+    }
+  ]
+}

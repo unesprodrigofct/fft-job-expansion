@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "jobKey": "skyseer",
+  "displayName": "Skyseer",
+  "sourceCharacter": "Rapha Galthena",
+  "sourceCommand": "Sky Mantra",
+  "targetJobId": null,
+  "commandAbilities": [],
+  "abilitiesVerifiedInTargetBuild": false,
+  "reactionAbilities": [],
+  "supportAbilities": [],
+  "movementAbilities": [],
+  "unlockRequirements": [
+    {
+      "job": "White Mage",
+      "jobLevel": 8
+    },
+    {
+      "job": "Time Mage",
+      "jobLevel": 8
+    },
+    {
+      "job": "Mystic",
+      "jobLevel": 8
+    }
+  ]
+}

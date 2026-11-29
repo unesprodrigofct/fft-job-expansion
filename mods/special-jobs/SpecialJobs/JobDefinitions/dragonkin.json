@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "jobKey": "dragonkin",
+  "displayName": "Dragonkin",
+  "sourceCharacter": "Reis Duelar",
+  "sourceCommand": "Dragon",
+  "targetJobId": null,
+  "commandAbilities": [],
+  "abilitiesVerifiedInTargetBuild": false,
+  "reactionAbilities": [],
+  "supportAbilities": [],
+  "movementAbilities": [],
+  "unlockRequirements": [
+    {
+      "job": "Black Mage",
+      "jobLevel": 4
+    },
+    {
+      "job": "Dragoon",
+      "jobLevel": 8
+    },
+    {
+      "job": "Monk",
+      "jobLevel": 8
+    }
+  ]
+}

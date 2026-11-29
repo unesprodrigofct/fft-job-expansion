@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "jobKey": "holy-knight",
+  "displayName": "Holy Knight",
+  "sourceCharacter": "Agrias Oaks",
+  "sourceCommand": "Holy Sword",
+  "targetJobId": null,
+  "commandAbilities": [
+    "Judgment Blade",
+    "Cleansing Strike",
+    "Northswain's Strike",
+    "Hallowed Bolt",
+    "Divine Ruination"
+  ],
+  "abilitiesVerifiedInTargetBuild": false,
+  "reactionAbilities": [
+    "Counter Tackle"
+  ],
+  "supportAbilities": [
+    "Equip Axes",
+    "Beastmaster",
+    "Evasive Stance",
+    "JP Boost"
+  ],
+  "movementAbilities": [
+    "Movement +1"
+  ],
+  "unlockRequirements": [
+    {
+      "job": "Knight",
+      "jobLevel": 8
+    },
+    {
+      "job": "White Mage",
+      "jobLevel": 8
+    }
+  ]
+}
