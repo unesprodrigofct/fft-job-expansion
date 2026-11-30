@@ -1,39 +1,39 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "jobKey": "templar",
   "displayName": "Templar",
   "sourceCharacter": "Beowulf Cadmus",
   "sourceCommand": "Spellblade",
-  "targetJobId": null,
-  "commandAbilities": [
-    "Blind",
-    "Syphon",
-    "Drain",
-    "Faith",
-    "Doubt",
-    "Zombie",
-    "Silence",
-    "Berserk",
-    "Chicken",
-    "Confuse",
-    "Dispel",
-    "Disable",
-    "Sleep",
-    "Break",
-    "Vengeance"
-  ],
   "abilitiesVerifiedInTargetBuild": false,
   "reactionAbilities": [
-    "Counter Tackle"
+    {
+      "id": 436,
+      "name": "Counter Tackle"
+    }
   ],
   "supportAbilities": [
-    "Equip Axes",
-    "Beastmaster",
-    "Evasive Stance",
-    "JP Boost"
+    {
+      "id": 460,
+      "name": "Equip Axes"
+    },
+    {
+      "id": 478,
+      "name": "Beastmaster"
+    },
+    {
+      "id": 479,
+      "name": "Evasive Stance"
+    },
+    {
+      "id": 463,
+      "name": "JP Boost"
+    }
   ],
   "movementAbilities": [
-    "Movement +1"
+    {
+      "id": 486,
+      "name": "Movement +1"
+    }
   ],
   "unlockRequirements": [
     {
@@ -44,5 +44,75 @@
       "job": "Mystic",
       "jobLevel": 8
     }
-  ]
+  ],
+  "targetJobRecords": [
+    {
+      "jobId": 31,
+      "commandId": 69,
+      "commandAbilities": [
+        {
+          "id": 234,
+          "name": "Blind"
+        },
+        {
+          "id": 235,
+          "name": "Syphon"
+        },
+        {
+          "id": 236,
+          "name": "Drain"
+        },
+        {
+          "id": 237,
+          "name": "Faith"
+        },
+        {
+          "id": 238,
+          "name": "Doubt"
+        },
+        {
+          "id": 239,
+          "name": "Zombie"
+        },
+        {
+          "id": 240,
+          "name": "Silence"
+        },
+        {
+          "id": 241,
+          "name": "Berserk"
+        },
+        {
+          "id": 242,
+          "name": "Chicken"
+        },
+        {
+          "id": 243,
+          "name": "Confuse"
+        },
+        {
+          "id": 244,
+          "name": "Dispel"
+        },
+        {
+          "id": 245,
+          "name": "Disable"
+        },
+        {
+          "id": 246,
+          "name": "Sleep"
+        },
+        {
+          "id": 247,
+          "name": "Break"
+        },
+        {
+          "id": 256,
+          "name": "Vengeance"
+        }
+      ],
+      "innateAbilities": []
+    }
+  ],
+  "dataEvidence": "IDs/names are cross-referenced from the supplied English NXD SQLite export and the Mod Studio JobData.xml / JobCommandData.xml reference tables; exact installed-build compatibility is not yet confirmed."
 }

@@ -41,7 +41,7 @@ public sealed class Mod
 
                 _logger.WriteLine(
                     $"[{_modConfig.ModId}] Loaded {jobId} — {definition.DisplayName} ({requirements}); " +
-                    $"command: {string.Join(", ", definition.CommandAbilities)}.");
+                    $"commands: {string.Join(", ", definition.TargetJobRecords.SelectMany(x => x.CommandAbilities).Select(x => $"{x.Name} [{x.Id}]").Distinct())}.");
             }
 
             _logger.WriteLine(

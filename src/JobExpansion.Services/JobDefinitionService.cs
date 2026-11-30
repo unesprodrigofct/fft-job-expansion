@@ -33,7 +33,7 @@ public sealed class JobDefinitionService(IJobDefinitionRepository repository)
 
         foreach (var definition in definitions)
         {
-            if (definition.SchemaVersion != 1)
+            if (definition.SchemaVersion != 2)
                 errors.Add($"{definition.JobKey}: unsupported schema version {definition.SchemaVersion}.");
 
             if (string.IsNullOrWhiteSpace(definition.JobKey) ||
@@ -47,8 +47,16 @@ public sealed class JobDefinitionService(IJobDefinitionRepository repository)
             if (definition.UnlockRequirements.Count is 1 or > 4)
                 errors.Add($"{definition.DisplayName}: define either no provisional requirements or 2–4 requirements.");
 
-            if (definition.CommandAbilities.Any(string.IsNullOrWhiteSpace))
-                errors.Add($"{definition.DisplayName}: command ability names cannot be empty.");
+            if (definition.TargetJobRecords.Any(x => x.JobId < 0 || x.CommandId < 0))
+                errors.Add($"{definition.DisplayName}: target job and command IDs cannot be negative.");
+
+            var abilityReferences = definition.ReactionAbilities
+                .Concat(definition.SupportAbilities)
+                .Concat(definition.MovementAbilities)
+                .Concat(definition.TargetJobRecords.SelectMany(x => x.CommandAbilities))
+                .Concat(definition.TargetJobRecords.SelectMany(x => x.InnateAbilities));
+            if (abilityReferences.Any(x => x.Id < 0 || string.IsNullOrWhiteSpace(x.Name)))
+                errors.Add($"{definition.DisplayName}: ability references need a non-negative ID and a name.");
 
             if (definition.UnlockRequirements.Any(x =>
                     string.IsNullOrWhiteSpace(x.Job) || x.JobLevel is < 1 or > 8))

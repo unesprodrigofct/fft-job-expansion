@@ -1,15 +1,40 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "jobKey": "divine-knight",
   "displayName": "Divine Knight",
   "sourceCharacter": "Meliadoul Tengille",
   "sourceCommand": "Unyielding Blade",
-  "targetJobId": null,
-  "commandAbilities": [],
   "abilitiesVerifiedInTargetBuild": false,
-  "reactionAbilities": [],
-  "supportAbilities": [],
-  "movementAbilities": [],
+  "reactionAbilities": [
+    {
+      "id": 436,
+      "name": "Counter Tackle"
+    }
+  ],
+  "supportAbilities": [
+    {
+      "id": 460,
+      "name": "Equip Axes"
+    },
+    {
+      "id": 478,
+      "name": "Beastmaster"
+    },
+    {
+      "id": 479,
+      "name": "Evasive Stance"
+    },
+    {
+      "id": 463,
+      "name": "JP Boost"
+    }
+  ],
+  "movementAbilities": [
+    {
+      "id": 486,
+      "name": "Movement +1"
+    }
+  ],
   "unlockRequirements": [
     {
       "job": "Knight",
@@ -19,5 +44,92 @@
       "job": "Geomancer",
       "jobLevel": 8
     }
-  ]
+  ],
+  "targetJobRecords": [
+    {
+      "jobId": 36,
+      "commandId": 64,
+      "commandAbilities": [
+        {
+          "id": 160,
+          "name": "Crush Armor"
+        },
+        {
+          "id": 161,
+          "name": "Crush Helm"
+        },
+        {
+          "id": 162,
+          "name": "Crush Weapon"
+        },
+        {
+          "id": 163,
+          "name": "Crush Accessory"
+        }
+      ],
+      "innateAbilities": [],
+      "evidenceNote": "The source character for this variant is not identified in the export."
+    },
+    {
+      "jobId": 37,
+      "commandId": 60,
+      "commandAbilities": [
+        {
+          "id": 160,
+          "name": "Crush Armor"
+        },
+        {
+          "id": 161,
+          "name": "Crush Helm"
+        },
+        {
+          "id": 162,
+          "name": "Crush Weapon"
+        }
+      ],
+      "innateAbilities": [],
+      "evidenceNote": "The source character for this variant is not identified in the export."
+    },
+    {
+      "jobId": 42,
+      "commandId": 67,
+      "commandAbilities": [
+        {
+          "id": 160,
+          "name": "Crush Armor"
+        },
+        {
+          "id": 161,
+          "name": "Crush Helm"
+        },
+        {
+          "id": 162,
+          "name": "Crush Weapon"
+        },
+        {
+          "id": 163,
+          "name": "Crush Accessory"
+        }
+      ],
+      "innateAbilities": [],
+      "evidenceNote": "The source character for this variant is not identified in the export."
+    },
+    {
+      "jobId": 47,
+      "commandId": 66,
+      "commandAbilities": [
+        {
+          "id": 160,
+          "name": "Crush Armor"
+        },
+        {
+          "id": 161,
+          "name": "Crush Helm"
+        }
+      ],
+      "innateAbilities": [],
+      "evidenceNote": "The source character for this variant is not identified in the export."
+    }
+  ],
+  "dataEvidence": "IDs/names are cross-referenced from the supplied English NXD SQLite export and the Mod Studio JobData.xml / JobCommandData.xml reference tables; exact installed-build compatibility is not yet confirmed."
 }

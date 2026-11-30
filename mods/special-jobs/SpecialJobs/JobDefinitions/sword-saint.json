@@ -1,15 +1,40 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "jobKey": "sword-saint",
   "displayName": "Sword Saint",
   "sourceCharacter": "Cidolfus Orlandeau",
   "sourceCommand": "Swordplay",
-  "targetJobId": null,
-  "commandAbilities": [],
   "abilitiesVerifiedInTargetBuild": false,
-  "reactionAbilities": [],
-  "supportAbilities": [],
-  "movementAbilities": [],
+  "reactionAbilities": [
+    {
+      "id": 436,
+      "name": "Counter Tackle"
+    }
+  ],
+  "supportAbilities": [
+    {
+      "id": 460,
+      "name": "Equip Axes"
+    },
+    {
+      "id": 478,
+      "name": "Beastmaster"
+    },
+    {
+      "id": 479,
+      "name": "Evasive Stance"
+    },
+    {
+      "id": 463,
+      "name": "JP Boost"
+    }
+  ],
+  "movementAbilities": [
+    {
+      "id": 486,
+      "name": "Movement +1"
+    }
+  ],
   "unlockRequirements": [
     {
       "job": "Knight",
@@ -27,5 +52,59 @@
       "job": "Samurai",
       "jobLevel": 8
     }
-  ]
+  ],
+  "targetJobRecords": [
+    {
+      "jobId": 13,
+      "commandId": 74,
+      "commandAbilities": [
+        {
+          "id": 155,
+          "name": "Judgment Blade"
+        },
+        {
+          "id": 156,
+          "name": "Cleansing Strike"
+        },
+        {
+          "id": 157,
+          "name": "Northswain's Strike"
+        },
+        {
+          "id": 158,
+          "name": "Hallowed Bolt"
+        },
+        {
+          "id": 159,
+          "name": "Divine Ruination"
+        },
+        {
+          "id": 160,
+          "name": "Crush Armor"
+        },
+        {
+          "id": 161,
+          "name": "Crush Helm"
+        },
+        {
+          "id": 162,
+          "name": "Crush Weapon"
+        },
+        {
+          "id": 163,
+          "name": "Crush Accessory"
+        },
+        {
+          "id": 164,
+          "name": "Duskblade"
+        },
+        {
+          "id": 165,
+          "name": "Shadowblade"
+        }
+      ],
+      "innateAbilities": []
+    }
+  ],
+  "dataEvidence": "IDs/names are cross-referenced from the supplied English NXD SQLite export and the Mod Studio JobData.xml / JobCommandData.xml reference tables; exact installed-build compatibility is not yet confirmed."
 }

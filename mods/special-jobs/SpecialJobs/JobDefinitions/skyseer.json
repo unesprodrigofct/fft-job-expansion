@@ -1,15 +1,40 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "jobKey": "skyseer",
   "displayName": "Skyseer",
   "sourceCharacter": "Rapha Galthena",
   "sourceCommand": "Sky Mantra",
-  "targetJobId": null,
-  "commandAbilities": [],
   "abilitiesVerifiedInTargetBuild": false,
-  "reactionAbilities": [],
-  "supportAbilities": [],
-  "movementAbilities": [],
+  "reactionAbilities": [
+    {
+      "id": 436,
+      "name": "Counter Tackle"
+    }
+  ],
+  "supportAbilities": [
+    {
+      "id": 460,
+      "name": "Equip Axes"
+    },
+    {
+      "id": 478,
+      "name": "Beastmaster"
+    },
+    {
+      "id": 479,
+      "name": "Evasive Stance"
+    },
+    {
+      "id": 463,
+      "name": "JP Boost"
+    }
+  ],
+  "movementAbilities": [
+    {
+      "id": 486,
+      "name": "Movement +1"
+    }
+  ],
   "unlockRequirements": [
     {
       "job": "White Mage",
@@ -23,5 +48,70 @@
       "job": "Mystic",
       "jobLevel": 8
     }
-  ]
+  ],
+  "targetJobRecords": [
+    {
+      "jobId": 25,
+      "commandId": 45,
+      "commandAbilities": [
+        {
+          "id": 169,
+          "name": "Heaven's Wrath"
+        },
+        {
+          "id": 170,
+          "name": "Ashura"
+        },
+        {
+          "id": 171,
+          "name": "Adamantine Blade"
+        },
+        {
+          "id": 172,
+          "name": "Maelstrom"
+        },
+        {
+          "id": 173,
+          "name": "Celestial Void"
+        },
+        {
+          "id": 174,
+          "name": "Divinity"
+        }
+      ],
+      "innateAbilities": []
+    },
+    {
+      "jobId": 41,
+      "commandId": 50,
+      "commandAbilities": [
+        {
+          "id": 169,
+          "name": "Heaven's Wrath"
+        },
+        {
+          "id": 170,
+          "name": "Ashura"
+        },
+        {
+          "id": 171,
+          "name": "Adamantine Blade"
+        },
+        {
+          "id": 172,
+          "name": "Maelstrom"
+        },
+        {
+          "id": 173,
+          "name": "Celestial Void"
+        },
+        {
+          "id": 174,
+          "name": "Divinity"
+        }
+      ],
+      "innateAbilities": []
+    }
+  ],
+  "dataEvidence": "IDs/names are cross-referenced from the supplied English NXD SQLite export and the Mod Studio JobData.xml / JobCommandData.xml reference tables; exact installed-build compatibility is not yet confirmed."
 }

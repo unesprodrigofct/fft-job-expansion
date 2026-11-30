@@ -3,7 +3,7 @@
   "ModName": "FFT Job Expansion - Special Jobs",
   "ModAuthor": "Unesprodrigofct",
   "ModVersion": "0.1.0",
-  "ModDescription": "Adds generic access to special character jobs. Gameplay integration is under development.",
+  "ModDescription": "Adds generic access to special character jobs through the Mod Studio Framework.",
   "ModDll": "SpecialJobs.dll",
   "ModR2RManagedDll32": "x86/SpecialJobs.dll",
   "ModR2RManagedDll64": "x64/SpecialJobs.dll",
@@ -20,7 +20,8 @@
     "fft_enhanced.exe"
   ],
   "ModDependencies": [
-    "fftivc.utility.modloader"
+    "fftivc.utility.modloader",
+    "fftivc.utility.modstudio.eventsetup"
   ],
   "OptionalDependencies": [],
   "ProjectUrl": "https://github.com/unesprodrigofct/fft-job-expansion"

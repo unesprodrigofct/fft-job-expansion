@@ -1,0 +1,30 @@
+{
+  "Format": "Mod Studio job",
+  "Version": 2,
+  "Name": "Templar",
+  "Like": 76,
+  "Record": [0, 0, 0, 0, 0, 0, 0, 0, 0, 152, 0, 27, 127, 0, 10, 120, 15, 80, 100, 100, 40, 120, 50, 80, 3, 3, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "Words": {
+    "Name": "Templar",
+    "Description": "A pious knight trained and sworn to protect the Church. The job command Spellblade allows the templar to use their magicked blade to instantly inflict status ailments on an opponent."
+  },
+  "Needs": [
+    {
+      "Job": 76,
+      "Level": 8
+    },
+    {
+      "Job": 85,
+      "Level": 8
+    }
+  ],
+  "Skillset": {
+    "Like": 16,
+    "Actions": [234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 256],
+    "Others": [436, 460, 478, 479, 463, 486],
+    "Words": {
+      "Name": "Spellblade",
+      "Description": "Templar job command. Instantly inflicts status ailments on opponents. Unit must be equipped with a sword or knight's sword."
+    }
+  }
+}

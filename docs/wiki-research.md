@@ -137,7 +137,7 @@ Other listed job abilities:
 
 ## Local NXD job/command records
 
-The Windows research handoff includes an FF16Tools SQLite export at `../windows-research/jobs.sqlite` and a report at `../windows-research/fft-game-data-report.md`. The NXD `Job-en`, `JobCommand-en`, and `Ability-en` records were queried locally. The installed game build and active mode were not established, so treat these as verified records from the supplied export, not yet as a fully build-qualified implementation map.
+The local research handoff includes an FF16Tools SQLite export at `../../special-jobs/jobs.sqlite` and a report at `../../special-jobs/fft-game-data-report.md`. The NXD `Job-en`, `JobCommand-en`, and `Ability-en` records were queried locally. The installed game build and active mode were not established, so treat these as verified records from the supplied export, not yet as a fully build-qualified implementation map.
 
 | Job | NXD Job keys | `jobtype+Id` value(s) | Linked command key(s) |
 | --- | --- | --- | --- |
@@ -162,7 +162,7 @@ Other command/ability mappings from that loader table, cross-referenced to the s
 - Skyseer / Sky Mantra (commands 45, 50): IDs 169–174.
 - Netherseer / Nether Mantra (command 46): IDs 175–180.
 
-These mappings are verified against the public loader table and the supplied English ability records, but not yet checked against the exact installed loader/game build. Do not infer that duplicate job records are interchangeable: in particular, use the standard five-skill Holy Sword set rather than Delita's extra Sanguine Sword. The local report also lists hardcoded JobData IDs; their relationship to every NXD variant still needs to be checked against the installed XML.
+These mappings are verified against the supplied Mod Studio loader table and English ability records, but not yet checked against the exact installed loader/game build. Do not infer that duplicate job records are interchangeable: in particular, use the standard five-skill Holy Sword set rather than Delita's extra Sanguine Sword. The Special Jobs schema-v2 manifests pair each NXD job ID with its command and ability IDs; see [`special-jobs-data-mapping.md`](special-jobs-data-mapping.md). Character-to-record matching for repeated variants is still unverified.
 
 ## Important version and naming cautions
 

@@ -1,29 +1,39 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "jobKey": "holy-knight",
   "displayName": "Holy Knight",
   "sourceCharacter": "Agrias Oaks",
   "sourceCommand": "Holy Sword",
-  "targetJobId": 30,
-  "commandAbilities": [
-    "Judgment Blade",
-    "Cleansing Strike",
-    "Northswain's Strike",
-    "Hallowed Bolt",
-    "Divine Ruination"
-  ],
   "abilitiesVerifiedInTargetBuild": false,
   "reactionAbilities": [
-    "Counter Tackle"
+    {
+      "id": 436,
+      "name": "Counter Tackle"
+    }
   ],
   "supportAbilities": [
-    "Equip Axes",
-    "Beastmaster",
-    "Evasive Stance",
-    "JP Boost"
+    {
+      "id": 460,
+      "name": "Equip Axes"
+    },
+    {
+      "id": 478,
+      "name": "Beastmaster"
+    },
+    {
+      "id": 479,
+      "name": "Evasive Stance"
+    },
+    {
+      "id": 463,
+      "name": "JP Boost"
+    }
   ],
   "movementAbilities": [
-    "Movement +1"
+    {
+      "id": 486,
+      "name": "Movement +1"
+    }
   ],
   "unlockRequirements": [
     {
@@ -34,5 +44,64 @@
       "job": "White Mage",
       "jobLevel": 8
     }
-  ]
+  ],
+  "targetJobRecords": [
+    {
+      "jobId": 30,
+      "commandId": 40,
+      "commandAbilities": [
+        {
+          "id": 155,
+          "name": "Judgment Blade"
+        },
+        {
+          "id": 156,
+          "name": "Cleansing Strike"
+        },
+        {
+          "id": 157,
+          "name": "Northswain's Strike"
+        },
+        {
+          "id": 158,
+          "name": "Hallowed Bolt"
+        },
+        {
+          "id": 159,
+          "name": "Divine Ruination"
+        }
+      ],
+      "innateAbilities": [],
+      "evidenceNote": "Provisional Agrias-compatible candidate; the export does not identify the character attached to this row."
+    },
+    {
+      "jobId": 52,
+      "commandId": 33,
+      "commandAbilities": [
+        {
+          "id": 155,
+          "name": "Judgment Blade"
+        },
+        {
+          "id": 156,
+          "name": "Cleansing Strike"
+        },
+        {
+          "id": 157,
+          "name": "Northswain's Strike"
+        },
+        {
+          "id": 158,
+          "name": "Hallowed Bolt"
+        },
+        {
+          "id": 159,
+          "name": "Divine Ruination"
+        }
+      ],
+      "innateAbilities": [],
+      "evidenceNote": "Second standard Holy Sword candidate; character mapping is not established."
+    }
+  ],
+  "dataEvidence": "IDs/names are cross-referenced from the supplied English NXD SQLite export and the Mod Studio JobData.xml / JobCommandData.xml reference tables; exact installed-build compatibility is not yet confirmed."
 }

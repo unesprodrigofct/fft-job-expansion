@@ -60,6 +60,16 @@ public sealed class JobDefinitionServiceTests
 
         Assert.Equal(7, definitions.Count);
         Assert.Empty(JobDefinitionService.Validate("special-jobs", definitions));
+        Assert.All(definitions, definition => Assert.NotEmpty(definition.TargetJobRecords));
+        Assert.All(
+            definitions.SelectMany(x => x.TargetJobRecords),
+            record =>
+            {
+                Assert.True(record.JobId > 0);
+                Assert.True(record.CommandId > 0);
+                Assert.NotEmpty(record.CommandAbilities);
+                Assert.All(record.CommandAbilities, ability => Assert.True(ability.Id > 0));
+            });
     }
 
     private static JobDefinition CreateDefinition(
@@ -68,7 +78,7 @@ public sealed class JobDefinitionServiceTests
         params (string Job, int Level)[] requirements) =>
         new()
         {
-            SchemaVersion = 1,
+            SchemaVersion = 2,
             JobKey = key,
             DisplayName = displayName,
             SourceCharacter = "Test Character",

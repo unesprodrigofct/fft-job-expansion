@@ -1,0 +1,34 @@
+{
+  "Format": "Mod Studio job",
+  "Version": 2,
+  "Name": "Netherseer",
+  "Like": 80,
+  "Record": [0, 0, 0, 0, 0, 0, 0, 0, 0, 129, 0, 6, 255, 0, 12, 75, 9, 120, 100, 100, 60, 60, 50, 150, 3, 3, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "Words": {
+    "Name": "Netherseer",
+    "Description": "An assassin able to bend the laws of nature with forbidden techniques. The job command Nether Mantra allows the netherseer to perform unique attacks with an otherworldly power distinct from magick."
+  },
+  "Needs": [
+    {
+      "Job": 80,
+      "Level": 8
+    },
+    {
+      "Job": 81,
+      "Level": 8
+    },
+    {
+      "Job": 82,
+      "Level": 8
+    }
+  ],
+  "Skillset": {
+    "Like": 11,
+    "Actions": [175, 176, 177, 178, 179, 180],
+    "Others": [436, 460, 478, 479, 463, 486],
+    "Words": {
+      "Name": "Nether Mantra",
+      "Description": "Netherseer job command. Attacks unconventionally with an otherworldly power distinct from magick, that deals greater damage as faith decreases."
+    }
+  }
+}
