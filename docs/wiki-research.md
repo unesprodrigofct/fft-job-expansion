@@ -135,6 +135,35 @@ Other listed job abilities:
 - The wiki gives no generic-job prerequisite for Beowulf's character-specific Templar. Any generic unlock recipe is a project decision and remains unassigned.
 - The page's ability data and voice quotes include *The Ivalice Chronicles* localization, but actual IDs, costs, formulas, and effects must still be checked against the installed build.
 
+## Local NXD job/command records
+
+The Windows research handoff includes an FF16Tools SQLite export at `../windows-research/jobs.sqlite` and a report at `../windows-research/fft-game-data-report.md`. The NXD `Job-en`, `JobCommand-en`, and `Ability-en` records were queried locally. The installed game build and active mode were not established, so treat these as verified records from the supplied export, not yet as a fully build-qualified implementation map.
+
+| Job | NXD Job keys | `jobtype+Id` value(s) | Linked command key(s) |
+| --- | --- | --- | --- |
+| Holy Knight | 5, 30, 52 | 2 | 29 (description explicitly says Delita-specific techniques), 40, 33 |
+| Templar | 31 | 21 | 69 (Spellblade) |
+| Divine Knight | 36, 37, 42, 47 | 25 | 64, 60, 67, 66 (Unyielding Blade variants) |
+| Dragonkin | 15 | 9 | 43 (Dragon) |
+| Sword Saint | 13 | 7 | 74 (Swordplay) |
+| Skyseer | 25, 41 | 18 | 45, 50 (Sky Mantra) |
+| Netherseer | 18, 26 | 12 | 46 (Nether Mantra) |
+
+The repeated keys are distinct NXD job records/variants. The Holy Knight data specifically distinguishes Delita's command record (29) from the standard Holy Sword descriptions (33/40). For the project manifest, provisionally select **Holy Knight job key 30** (linked to standard Holy Sword command 40) as the Agrias-based implementation; do not use Delita's job key 5/command 29. This is a practical fallback selection, not proof that key 30 is uniquely Agrias's record. Key 52/command 33 is another standard-looking record and remains a fallback if later inspection shows key 30 is unsuitable.
+
+The loader's public [`JobCommandData.xml`](https://raw.githubusercontent.com/Nenkai/fftivc.utility.modloader/master/fftivc.utility.modloader/TableData/JobCommandData.xml) maps the standard Holy Sword command records 33 and 40 to ability IDs **155–159**, ending in **Divine Ruination**. Delita's command 29 has those five plus ability 45 (**Sanguine Sword**), consistent with its NXD description calling out Delita-specific techniques. This supports using job key 30 / command 40 for the Agrias-style five-skill set; key 52 / command 33 is an equivalent-looking five-skill candidate. The installed game build still needs to be matched against the loader source version.
+
+Other command/ability mappings from that loader table, cross-referenced to the supplied English `Ability` table:
+
+- Templar / Spellblade (command 69): IDs 234–247 plus Vengeance (256).
+- Divine Knight / Unyielding Blade (commands 60, 64, 66, 67): subsets of IDs 160–163; command variants differ in which Crush actions they expose.
+- Sword Saint / Swordplay (command 74): IDs 155–165, combining Holy Sword, equipment-breaking, and Fell Sword actions.
+- Dragonkin / Dragon (command 43): IDs 248–255, including three elemental breaths, Dragon's Charm/Gift/Might/Speed, and Holy Breath.
+- Skyseer / Sky Mantra (commands 45, 50): IDs 169–174.
+- Netherseer / Nether Mantra (command 46): IDs 175–180.
+
+These mappings are verified against the public loader table and the supplied English ability records, but not yet checked against the exact installed loader/game build. Do not infer that duplicate job records are interchangeable: in particular, use the standard five-skill Holy Sword set rather than Delita's extra Sanguine Sword. The local report also lists hardcoded JobData IDs; their relationship to every NXD variant still needs to be checked against the installed XML.
+
 ## Important version and naming cautions
 
 - In *The War of the Lions*, Gaffgarion's enemy job is called **Fell Knight** to distinguish it from the generic **Dark Knight**. The project must keep these as distinct job implementations where both are present.

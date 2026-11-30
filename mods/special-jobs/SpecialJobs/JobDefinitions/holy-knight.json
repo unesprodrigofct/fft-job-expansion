@@ -4,7 +4,7 @@
   "displayName": "Holy Knight",
   "sourceCharacter": "Agrias Oaks",
   "sourceCommand": "Holy Sword",
-  "targetJobId": null,
+  "targetJobId": 30,
   "commandAbilities": [
     "Judgment Blade",
     "Cleansing Strike",
