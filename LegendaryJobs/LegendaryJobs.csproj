@@ -17,12 +17,12 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="../../../src/JobExpansion.Domain/JobExpansion.Domain.csproj" />
-    <ProjectReference Include="../../../src/JobExpansion.Core/JobExpansion.Core.csproj" />
-    <ProjectReference Include="../../../src/JobExpansion.Repositories/JobExpansion.Repositories.csproj" />
-    <ProjectReference Include="../../../src/JobExpansion.Services/JobExpansion.Services.csproj" />
-    <ProjectReference Include="../../../src/JobExpansion.Adapters.Json/JobExpansion.Adapters.Json.csproj" />
-    <ProjectReference Include="../../../src/JobExpansion.Plugins.Special/JobExpansion.Plugins.Special.csproj" />
+    <ProjectReference Include="../src/JobExpansion.Domain/JobExpansion.Domain.csproj" />
+    <ProjectReference Include="../src/JobExpansion.Core/JobExpansion.Core.csproj" />
+    <ProjectReference Include="../src/JobExpansion.Repositories/JobExpansion.Repositories.csproj" />
+    <ProjectReference Include="../src/JobExpansion.Services/JobExpansion.Services.csproj" />
+    <ProjectReference Include="../src/JobExpansion.Adapters.Json/JobExpansion.Adapters.Json.csproj" />
+    <ProjectReference Include="../src/JobExpansion.Plugins.Special/JobExpansion.Plugins.Special.csproj" />
   </ItemGroup>
 
   <ItemGroup>

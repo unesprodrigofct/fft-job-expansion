@@ -1,5 +1,7 @@
 # Job Wiki Research
 
+> Historical research: the original scope included jobs and packages that are no longer planned. See `spec.md` for the current roster.
+
 ## Research status
 
 This is a **preliminary research log**, not a final unlock-requirement proposal. Direct requests to the Final Fantasy Wiki/Fandom pages returned HTTP 403 in the research environment, so the notes below use indexed wiki excerpts and cross-references, checked against available game guides where possible. Revisit the linked pages and verify the details against the confirmed target game version before finalizing any design.

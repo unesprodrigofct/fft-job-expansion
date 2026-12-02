@@ -80,7 +80,6 @@ Balance review notes:
 - **Skyseer build synergy:** Unlike Dragonkin's reported instant Holy Breath, Sky Mantra has a casting time and can be interrupted by Silence while charging. However, a generic mage can pair Sky Mantra with Summoner or another MP-intensive secondary command, then continue attacking after MP runs out. Treat this flexibility and its strong magick scaling as part of Skyseer's power budget, not just its stand-alone job stats.
 - **Netherseer (Special Jobs):** Black Mage Lv. 8 + Time Mage Lv. 8 + Summoner Lv. 8. It resembles Skyseer but is Faith-dependent; the wiki reports The Ivalice Chronicles changes the usual low-Faith interaction, so confirm the game's actual formula before balancing. Its multi-hit attacks can likewise concentrate on one target.
 - **Netherseer (Special Jobs):** Black Mage Lv. 8 + Time Mage Lv. 8 + Summoner Lv. 8.
-- **Ark Knight (Guest Jobs):** Job Level 8 Samurai is a proposed thematic requirement; confirm it during the research and balance review.
 
 These are proposed design requirements, not canonical game unlock conditions. They remain subject to wiki research, checking that prerequisite job levels are achievable for generic units in the target build, and the planned balance review. Requirements for other jobs remain undecided.
 

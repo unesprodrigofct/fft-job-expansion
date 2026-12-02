@@ -20,7 +20,7 @@
     <ProjectReference Include="../../src/JobExpansion.Adapters.Json/JobExpansion.Adapters.Json.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="../../mods/special-jobs/SpecialJobs/JobDefinitions/*.json">
+    <Content Include="../../LegendaryJobs/JobDefinitions/*.json">
       <Link>JobDefinitions/%(Filename)%(Extension)</Link>
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
