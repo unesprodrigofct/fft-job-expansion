@@ -1,22 +1,22 @@
-# fft-job-expansion
+# Legendary Jobs
 
-A modular *Final Fantasy Tactics* project that makes Special, Enemy, and Guest Jobs available to generic units, with custom unlock requirements, abilities, and sprites.
+A single *Final Fantasy Tactics: The Ivalice Chronicles* mod bringing selected legendary jobs to generic units.
+
+The planned roster is Holy Knight, Divine Knight, Skyseer (female), Netherseer (male), Fallen Knight, and Assassin. The existing package contains all except Fallen Knight; Assassin is a testing prototype, and the gender restrictions and in-game artwork still need implementation and validation.
 
 ## Repository layout
 
 - `docs/spec.md` — project scope, class roster, and shared design requirements.
 - `docs/balance-progression.md` — research and methodology for class unlock requirements and balance.
 - `docs/wiki-research.md` — preliminary job wiki research and version-specific cautions.
-- `docs/compatibility.md` — compatibility notes for installing the mods together.
+- `docs/compatibility.md` — compatibility notes (historical multi-package plan).
 - `docs/software-architecture.md` — modular-monolith boundaries, adapters, and implementation sequence.
 - `docs/example-mod-analysis.md` — notes from the `FFTGenericJobs` reference project.
 - `assets/img/` — image references and concepts, organized by package and job.
-- `mods/special-jobs/` — Special Jobs package.
-- `mods/enemy-jobs/` — Enemy Jobs package.
-- `mods/guest-jobs/` — Guest Jobs package.
+- `mods/special-jobs/` — existing Legendary Jobs package, retaining its technical path for compatibility.
 - `tools/` — development utilities, if needed.
 
-Each package is intended to be independently installable and releasable through Reloaded-II, with the FFTIVC utility mod loader as a dependency. Prefer its supported table merging and asset override features; use custom runtime hooks only if a required change cannot be implemented through the shared loader. The current Special Jobs implementation is still a data-loading/validation scaffold and does not change gameplay.
+The mod targets Reloaded-II, the FFTIVC utility mod loader and Mod Studio Framework. The existing technical mod ID is retained to avoid breaking installed data; renaming it requires a separate migration.
 
 ## Development
 

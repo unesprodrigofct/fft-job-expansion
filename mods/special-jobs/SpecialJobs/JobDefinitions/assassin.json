@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "jobKey": "assassin",
+  "displayName": "Assassin",
+  "sourceCharacter": "Celia",
+  "sourceCommand": "Subdual Arts",
+  "abilitiesVerifiedInTargetBuild": false,
+  "reactionAbilities": [{"id": 436, "name": "Counter Tackle"}],
+  "supportAbilities": [
+    {"id": 460, "name": "Equip Axes"},
+    {"id": 478, "name": "Beastmaster"},
+    {"id": 479, "name": "Evasive Stance"},
+    {"id": 463, "name": "JP Boost"}
+  ],
+  "movementAbilities": [{"id": 486, "name": "Movement +1"}],
+  "unlockRequirements": [
+    {"job": "Thief", "jobLevel": 8},
+    {"job": "Ninja", "jobLevel": 8}
+  ],
+  "targetJobRecords": [
+    {
+      "jobId": 45,
+      "commandId": 54,
+      "commandAbilities": [
+        {"id": 181, "name": "Petrify"},
+        {"id": 182, "name": "Shadowbind"},
+        {"id": 183, "name": "Suffocate"},
+        {"id": 154, "name": "Ultima"},
+        {"id": 201, "name": "Charm"}
+      ],
+      "innateAbilities": [{"id": 477, "name": "Dual Wield"}],
+      "evidenceNote": "Provisional Assassin/Subdual Arts candidate from the supplied game data; verify in game."
+    }
+  ],
+  "dataEvidence": "JobData.xml and JobCommandData.xml. Squire level 1 is temporary for testing; the agreed final requirement is Thief level 8 plus Ninja level 8."
+}

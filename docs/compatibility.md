@@ -1,5 +1,7 @@
 # Compatibility
 
+> Historical multi-package planning: Legendary Jobs is now a single package. The guidance below must be reviewed before release.
+
 ## Package model
 
 Special Jobs, Enemy Jobs, and Guest Jobs are separate mod packages maintained in this repository. Each package should be independently installable and releasable.

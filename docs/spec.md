@@ -1,4 +1,6 @@
-# FFT Exclusive Jobs Expansion
+# Legendary Jobs
+
+> **Current scope:** one mod with Holy Knight, Divine Knight, Skyseer (female only), Netherseer (male only), Fallen Knight and Assassin. Fallen Knight is planned; Assassin is a testing prototype, and the gender restrictions still need implementation. Fallen Knight uses Gaffgarion and Balmafula as visual bases with a black/red palette. Assassin uses Argath Thadalfus for the male base and Celia for the female base, with black clothing and dark hair. Assassin temporarily unlocks at Squire level 1 for testing; the agreed final requirement is Thief 8 and Ninja 8. The older multi-package proposal below is historical and superseded wherever it conflicts with this scope.
 
 ## Overview
 
@@ -14,7 +16,7 @@ The project is maintained as one repository containing three independently insta
 
 ## Mod rosters
 
-- **Special Jobs:** Holy Knight, Templar, Divine Knight, Dragonkin, Sword Saint, Skyseer, and Netherseer.
+- **Special Jobs:** Holy Knight, Divine Knight, Skyseer, and Netherseer.
 - **Enemy Jobs:** Assassin, Ark Knight, Fell Knight, Rune Knight, Nightblade, Sorcerer, and Celebrant.
 - **Guest Jobs:** Astrologer, Cleric, Fell Knight, Princess, and Ark Knight.
 
@@ -74,13 +76,8 @@ The following jobs are in the Special Jobs package. The proposed unlock requirem
 | --- | --- |
 | Holy Knight | Knight Lv. 8 + White Mage Lv. 8 |
 | Divine Knight | Knight Lv. 8 + Geomancer Lv. 8 |
-| Dragonkin | Black Mage Lv. 4 + Dragoon Lv. 8 + Monk Lv. 8 |
-| Templar | Knight Lv. 8 + Mystic Lv. 8 |
-| Sword Saint | Knight Lv. 8 + Holy Knight Lv. 5 + Divine Knight Lv. 5 + Samurai Lv. 8 |
 | Skyseer | White Mage Lv. 8 + Time Mage Lv. 8 + Mystic Lv. 8 |
 | Netherseer | Black Mage Lv. 8 + Time Mage Lv. 8 + Summoner Lv. 8 |
-
-The wiki's job name is **Dragonkin**; “Dragonskin” in the proposed list is treated as a typo.
 
 For each, complete wiki-based skillset research, validate the proposed Job Level requirements against the target build, and define the male/female sprite approach before implementation.
 

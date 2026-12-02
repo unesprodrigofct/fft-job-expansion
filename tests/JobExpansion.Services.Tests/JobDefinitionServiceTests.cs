@@ -58,7 +58,7 @@ public sealed class JobDefinitionServiceTests
         var repository = new JsonJobDefinitionRepository(definitionsDirectory);
         var definitions = repository.Load();
 
-        Assert.Equal(7, definitions.Count);
+        Assert.Equal(5, definitions.Count);
         Assert.Empty(JobDefinitionService.Validate("special-jobs", definitions));
         Assert.All(definitions, definition => Assert.NotEmpty(definition.TargetJobRecords));
         Assert.All(

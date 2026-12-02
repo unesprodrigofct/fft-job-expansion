@@ -1,5 +1,7 @@
 # Software Architecture
 
+> Historical multi-package planning: the current project ships one Legendary Jobs package; the Enemy and Guest plugin projects have been removed.
+
 ## Goal
 
 Build this repository as a **modular monolith**: one solution and shared domain/application code, split into explicit modules with narrow contracts. The architecture should be understandable as a portfolio project without adding infrastructure that the game or loader does not need.

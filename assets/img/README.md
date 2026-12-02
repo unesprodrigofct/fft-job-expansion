@@ -1,15 +1,13 @@
 # Class Image Assets
 
-Store visual references, generated concepts, and eventual sprite work in the matching package/class folder.
+Store visual references, generated concepts, and eventual sprite work in the matching class folder.
 
 ```text
 assets/img/
-├── special-jobs/<job-name>/
-├── enemy-jobs/<job-name>/
-└── guest-jobs/<job-name>/
+└── special-jobs/<job-name>/
 ```
 
-Keep same-named jobs in different packages separate. Where relevant, label files clearly by purpose and character presentation, for example:
+Where relevant, label files clearly by purpose and character presentation, for example:
 
 - `concept-male.png`
 - `concept-female.png`

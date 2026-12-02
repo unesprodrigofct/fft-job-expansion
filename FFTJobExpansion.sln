@@ -1,4 +1,4 @@
-
+﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
@@ -17,10 +17,6 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobExpansion.Adapters.Json"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobExpansion.Plugins.Special", "src\JobExpansion.Plugins.Special\JobExpansion.Plugins.Special.csproj", "{E1457FE3-7480-4A1F-9911-64EB7D76C358}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobExpansion.Plugins.Enemy", "src\JobExpansion.Plugins.Enemy\JobExpansion.Plugins.Enemy.csproj", "{EB28F83B-76CC-4ECF-B3DC-9E93CEA5C226}"
-EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobExpansion.Plugins.Guest", "src\JobExpansion.Plugins.Guest\JobExpansion.Plugins.Guest.csproj", "{14606CDB-3C86-4CF7-97F2-8F570CCF5A88}"
-EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "mods", "mods", "{27FD01F6-399A-4F3E-951C-4B52D13069EB}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "special-jobs", "special-jobs", "{9162BA5C-1370-4DBF-8F9B-989571FBEDC3}"
@@ -35,9 +31,6 @@ Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
-	EndGlobalSection
-	GlobalSection(SolutionProperties) = preSolution
-		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{D729B744-3778-43D9-8393-97C031BF5212}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
@@ -64,14 +57,6 @@ Global
 		{E1457FE3-7480-4A1F-9911-64EB7D76C358}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{E1457FE3-7480-4A1F-9911-64EB7D76C358}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{E1457FE3-7480-4A1F-9911-64EB7D76C358}.Release|Any CPU.Build.0 = Release|Any CPU
-		{EB28F83B-76CC-4ECF-B3DC-9E93CEA5C226}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{EB28F83B-76CC-4ECF-B3DC-9E93CEA5C226}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{EB28F83B-76CC-4ECF-B3DC-9E93CEA5C226}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{EB28F83B-76CC-4ECF-B3DC-9E93CEA5C226}.Release|Any CPU.Build.0 = Release|Any CPU
-		{14606CDB-3C86-4CF7-97F2-8F570CCF5A88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{14606CDB-3C86-4CF7-97F2-8F570CCF5A88}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{14606CDB-3C86-4CF7-97F2-8F570CCF5A88}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{14606CDB-3C86-4CF7-97F2-8F570CCF5A88}.Release|Any CPU.Build.0 = Release|Any CPU
 		{8253F9CB-0676-44F2-9A1A-75C4D4A2AD2F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{8253F9CB-0676-44F2-9A1A-75C4D4A2AD2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8253F9CB-0676-44F2-9A1A-75C4D4A2AD2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -81,6 +66,9 @@ Global
 		{942C4AA0-9BDD-4C75-A077-AA2D1EF68189}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{942C4AA0-9BDD-4C75-A077-AA2D1EF68189}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{D729B744-3778-43D9-8393-97C031BF5212} = {73EBE4C4-8630-4D28-B8CE-069AA9D7840F}
 		{6D2064D4-1BB8-4381-AF3D-5BF410BC073D} = {73EBE4C4-8630-4D28-B8CE-069AA9D7840F}
@@ -88,8 +76,6 @@ Global
 		{E19F926A-5EE8-4EB0-9D72-A468FD8DC984} = {73EBE4C4-8630-4D28-B8CE-069AA9D7840F}
 		{C97B659C-9E4E-4251-B626-7EBBAACA1BAA} = {73EBE4C4-8630-4D28-B8CE-069AA9D7840F}
 		{E1457FE3-7480-4A1F-9911-64EB7D76C358} = {73EBE4C4-8630-4D28-B8CE-069AA9D7840F}
-		{EB28F83B-76CC-4ECF-B3DC-9E93CEA5C226} = {73EBE4C4-8630-4D28-B8CE-069AA9D7840F}
-		{14606CDB-3C86-4CF7-97F2-8F570CCF5A88} = {73EBE4C4-8630-4D28-B8CE-069AA9D7840F}
 		{9162BA5C-1370-4DBF-8F9B-989571FBEDC3} = {27FD01F6-399A-4F3E-951C-4B52D13069EB}
 		{8253F9CB-0676-44F2-9A1A-75C4D4A2AD2F} = {9162BA5C-1370-4DBF-8F9B-989571FBEDC3}
 		{942C4AA0-9BDD-4C75-A077-AA2D1EF68189} = {C954ACE2-5137-4DCA-B5FB-0DF0B4E32D61}

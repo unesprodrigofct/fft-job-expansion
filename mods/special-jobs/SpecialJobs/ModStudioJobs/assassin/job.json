@@ -1,0 +1,32 @@
+{
+  "Format": "Mod Studio job",
+  "Version": 2,
+  "Name": "Assassin",
+  "Like": 89,
+  "Words": {
+    "Name": "Assassin",
+    "Description": "A stealthy fighter who employs Subdual Arts to disable and defeat foes."
+  },
+  "Needs": [{"Job": 74, "Level": 1}],
+  "Skillset": {
+    "Like": 7,
+    "Actions": [181, 182, 183, 154, 201],
+    "Others": [436, 460, 478, 479, 463, 486],
+    "Words": {
+      "Name": "Subdual Arts",
+      "Description": "Techniques used to incapacitate and defeat opponents."
+    }
+  },
+  "Look": {
+    "Like": 89,
+    "Colors": {
+      "Man": [["#000000", "#202018", "#E0D8D0", "#302C2C", "#514846", "#252A34", "#49505B", "#22262C", "#383D46", "#555B68", "#272321", "#453D36", "#6C6050", "#905828", "#B88058", "#E0B088"]],
+      "Woman": [["#000000", "#282820", "#E0D0A0", "#282426", "#3A3435", "#51484A", "#706466", "#211F23", "#3C393E", "#5A565B", "#292420", "#494039", "#6B5D50", "#905830", "#B87058", "#E0A888"]]
+    },
+    "Textures": {
+      "Man": ["man_upper.bin", "man_lower.bin"],
+      "Woman": ["woman_upper.bin", "woman_lower.bin"]
+    },
+    "Frames": {"Man": 1, "Woman": 1}
+  }
+}
