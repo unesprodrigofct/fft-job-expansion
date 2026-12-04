@@ -1,0 +1,28 @@
+{
+  "ModId": "fft-job-expansion.special-jobs",
+  "ModName": "Legendary Jobs",
+  "ModAuthor": "Unesprodrigofct",
+  "ModVersion": "0.1.0",
+  "ModDescription": "Adds generic access to special character jobs through the Mod Studio Framework.",
+  "ModDll": "SpecialJobs.dll",
+  "ModR2RManagedDll32": "x86/SpecialJobs.dll",
+  "ModR2RManagedDll64": "x64/SpecialJobs.dll",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "Tags": [
+    "Final Fantasy Tactics",
+    "Jobs"
+  ],
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "SupportedAppId": [
+    "fft_enhanced.exe"
+  ],
+  "ModDependencies": [
+    "fftivc.utility.modloader",
+    "fftivc.utility.modstudio.eventsetup"
+  ],
+  "OptionalDependencies": [],
+  "ProjectUrl": "https://github.com/unesprodrigofct/fft-job-expansion"
+}

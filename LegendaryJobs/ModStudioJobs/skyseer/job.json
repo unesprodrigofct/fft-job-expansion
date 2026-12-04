@@ -1,0 +1,37 @@
+{
+  "Format": "Mod Studio job",
+  "Version": 2,
+  "Name": "Skyseer",
+  "Like": 85,
+  "Record": [0, 0, 0, 0, 0, 0, 0, 0, 0, 129, 130, 134, 255, 0, 12, 75, 10, 110, 100, 100, 60, 50, 50, 120, 3, 3, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "Words": {
+    "Name": "Skyseer",
+    "Description": "An assassin able to bend the laws of nature with forbidden techniques. The job command Sky Mantra allows the skyseer to perform unique attacks with an arcane power distinct from magick."
+  },
+  "Needs": [{"Job": 81, "Level": 8}, {"Job": 85, "Level": 8}],
+  "Skillset": {
+    "Like": 16,
+    "Actions": [169, 170, 171, 172, 173, 174],
+    "Others": [436, 460, 478, 479, 463, 486],
+    "Words": {
+      "Name": "Sky Mantra",
+      "Description": "Skyseer job command. Attacks unconventionally with an arcane power distinct from magick, that is uninfluenced by faith."
+    }
+  },
+  "Look": {
+    "Like": 85,
+    "Colors": {
+      "Man": [["#000000","#282820","#C0C0B0","#902010","#404030","#706860","#989088","#403128","#684D3B","#99795C","#B87828","#E8B848","#502818","#684820","#906038","#B07858"]],
+      "Woman": [["#000000","#282820","#C0C0B0","#802010","#505860","#9BA6B1","#E1E8EB","#20395A","#416C9B","#81A7CE","#886820","#D09840","#502818","#684820","#906038","#B07858"]]
+    },
+    "Textures": {
+      "Man": ["man_upper.bin", "man_lower.bin"],
+      "Woman": ["woman_upper.bin", "woman_lower.bin"]
+    },
+    "Frames": {"Man": 2, "Woman": 2},
+    "Portraits": {
+      "Man": ["fft_job_expansion_netherseer_original_marach_uitx"],
+      "Woman": ["fft_job_expansion_skyseer_original_rapha_uitx"]
+    }
+  }
+}

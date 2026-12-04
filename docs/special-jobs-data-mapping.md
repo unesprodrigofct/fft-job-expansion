@@ -1,0 +1,29 @@
+# Special Jobs — NXD ID Mapping
+
+The five current job manifests use schema version 2. Each `targetJobRecords` entry keeps a job ID paired with its linked command ID and that command's ordered ability IDs. Reaction, support, and movement entries use the IDs from the linked `JobCommandData.xml` record.
+
+## Mapped records
+
+| Job | NXD job ID → command ID | Command ability IDs |
+| --- | --- | --- |
+| Holy Knight | 30 → 40; 52 → 33 | 155–159 |
+| Divine Knight | 36 → 64; 37 → 60; 42 → 67; 47 → 66 | 160–163, varying by command variant |
+| Skyseer | 25 → 45; 41 → 50 | 169–174 |
+| Assassin | 45 → 54 | 181–183, 154, 201 |
+| Fallen Knight | 17 → 39 | 165, 164 |
+
+Holy Knight job 5 / command 29 is Delita's distinct variant and is intentionally not used for Agrias's five-ability set. The standard Holy Knight records 30/40 and 52/33 have the same five abilities; the export does not prove which character each row represents, so both are retained as candidates. Divine Knight and Skyseer rows are also kept paired as exported rather than guessing the source character for each variant.
+
+The six reaction/support/movement IDs present on the selected command records are:
+
+- Reaction: `436` Counter Tackle
+- Support: `460` Equip Axes, `478` Beastmaster, `479` Evasive Stance, `463` JP Boost
+- Movement: `486` Movement +1
+
+## Evidence and limitation
+
+Names are from the supplied English `jobs.sqlite` tables (`Job-en`, `JobCommand-en`, and `Ability-en`). Job-to-command links and ability slots are cross-checked against the Mod Studio reference `data/JobData.xml` and `data/JobCommandData.xml`. The export's exact game build and active mode have not been confirmed, so every manifest keeps `abilitiesVerifiedInTargetBuild` set to `false`. Character-to-record mapping for repeated job variants also remains unverified.
+
+The deployable files are under `LegendaryJobs/ModStudioJobs/<job-key>/job.json`. They use Mod Studio Framework's `Mod Studio job` version 2 format, generic job records for stats, the selected command ability IDs, and agreed unlock requirements. `ModConfig.json` declares the Framework dependency, and the project copies manifests and texture binaries into its Reloaded-II output.
+
+The textures are palette-based first passes using the game's extracted generic sprite sheets, not newly drawn sprite geometry. In-game appearance and palette behavior still need validation.

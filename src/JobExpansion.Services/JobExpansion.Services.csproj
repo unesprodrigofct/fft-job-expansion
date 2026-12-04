@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../JobExpansion.Core/JobExpansion.Core.csproj" />
+    <ProjectReference Include="../JobExpansion.Domain/JobExpansion.Domain.csproj" />
+    <ProjectReference Include="../JobExpansion.Repositories/JobExpansion.Repositories.csproj" />
+  </ItemGroup>
+</Project>

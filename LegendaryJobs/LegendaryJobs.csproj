@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows7.0</TargetFramework>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>FftJobExpansion.SpecialJobs</RootNamespace>
+    <AssemblyName>SpecialJobs</AssemblyName>
+    <OutputPath>$(RELOADEDIIMODS)/fft-job-expansion.specialjobs</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Reloaded.Mod.Interfaces" Version="2.4.0" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../src/JobExpansion.Domain/JobExpansion.Domain.csproj" />
+    <ProjectReference Include="../src/JobExpansion.Core/JobExpansion.Core.csproj" />
+    <ProjectReference Include="../src/JobExpansion.Repositories/JobExpansion.Repositories.csproj" />
+    <ProjectReference Include="../src/JobExpansion.Services/JobExpansion.Services.csproj" />
+    <ProjectReference Include="../src/JobExpansion.Adapters.Json/JobExpansion.Adapters.Json.csproj" />
+    <ProjectReference Include="../src/JobExpansion.Plugins.Special/JobExpansion.Plugins.Special.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="ModConfig.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="JobDefinitions/**/*.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ModStudioJobs/**/*.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="ModStudioJobs/**/*.bin">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="FFTIVC/**/*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <Target Name="CheckReloadedModsPath" BeforeTargets="Build">
+    <Error Condition="'$(RELOADEDIIMODS)' == ''"
+           Text="Set the RELOADEDIIMODS environment variable to your Reloaded-II mods directory." />
+  </Target>
+</Project>

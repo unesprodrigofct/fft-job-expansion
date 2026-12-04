@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 2,
+  "jobKey": "fallen-knight",
+  "displayName": "Fallen Knight",
+  "sourceCharacter": "Gaffgarion",
+  "sourceCommand": "Fell Sword",
+  "abilitiesVerifiedInTargetBuild": false,
+  "reactionAbilities": [{"id": 436, "name": "Counter Tackle"}],
+  "supportAbilities": [
+    {"id": 460, "name": "Equip Axes"},
+    {"id": 478, "name": "Beastmaster"},
+    {"id": 479, "name": "Evasive Stance"},
+    {"id": 463, "name": "JP Boost"}
+  ],
+  "movementAbilities": [{"id": 486, "name": "Movement +1"}],
+  "unlockRequirements": [
+    {"job": "Knight", "jobLevel": 8},
+    {"job": "Black Mage", "jobLevel": 8}
+  ],
+  "targetJobRecords": [
+    {
+      "jobId": 17,
+      "commandId": 39,
+      "commandAbilities": [
+        {"id": 165, "name": "Shadowblade"},
+        {"id": 164, "name": "Duskblade"}
+      ],
+      "innateAbilities": [],
+      "evidenceNote": "Fell Knight record and Fell Sword command from the supplied reference data; verify in the target build."
+    }
+  ],
+  "dataEvidence": "JobData.xml and JobCommandData.xml. The agreed mod unlock requirement is Knight level 8 plus Black Mage level 8."
+}
