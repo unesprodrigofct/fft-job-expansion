@@ -33,6 +33,12 @@ The requirements and abilities are configured but still need validation in the t
 
 The mod targets Reloaded-II, the FFTIVC utility mod loader and Mod Studio Framework. The existing technical mod ID is retained to avoid breaking installed data; renaming it requires a separate migration.
 
+## Credits
+
+- Thanks to the creators of Reloaded-II, the FFTIVC Utility Mod Loader, and Mod Studio Framework for the modding tools.
+- Thanks to the *Final Fantasy Tactics* community for its documentation and technical research.
+- Celia- and Balmafula-inspired static portrait artwork was generated with PixelLab.
+
 ## Development
 
 The solution targets .NET 8. Set `RELOADEDIIMODS` to a Reloaded-II mods output directory to build the Legendary Jobs package:
