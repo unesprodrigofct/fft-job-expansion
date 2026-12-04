@@ -11,7 +11,7 @@
   "Needs": [{"Job": 83, "Level": 8}, {"Job": 89, "Level": 8}],
   "Skillset": {
     "Like": 7,
-    "Actions": [181, 182, 183, 154, 201],
+    "Actions": ["Petrify", "Shadowbind", "Suffocate", "Ultima", "Charm"],
     "Others": [436, 460, 478, 479, 463, 486],
     "Words": {
       "Name": "Subdual Arts",

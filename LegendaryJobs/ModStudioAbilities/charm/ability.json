@@ -1,0 +1,12 @@
+{
+  "Format": "Mod Studio ability",
+  "Version": 1,
+  "Name": "Charm",
+  "Like": 201,
+  "Record": [244, 1, 100, 65, 18, 0, 0, 160],
+  "Action": [3, 0, 0, 0, 41, 70, 0, 62, 0, 0, 1, 81, 16, 0],
+  "Words": {
+    "Name": "Charm",
+    "Description": "Attempts to charm the target. A copy of the original Assassin technique."
+  }
+}

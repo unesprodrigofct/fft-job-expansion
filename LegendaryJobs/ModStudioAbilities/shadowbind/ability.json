@@ -1,0 +1,12 @@
+{
+  "Format": "Mod Studio ability",
+  "Version": 1,
+  "Name": "Shadowbind",
+  "Like": 182,
+  "Record": [200, 0, 100, 65, 18, 0, 0, 129],
+  "Action": [4, 0, 0, 0, 56, 0, 0, 44, 0, 0, 1, 17, 16, 0],
+  "Words": {
+    "Name": "Shadowbind",
+    "Description": "Immobilizes the target. A copy of the original Assassin technique."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "Format": "Mod Studio ability",
+  "Version": 1,
+  "Name": "Suffocate",
+  "Like": 183,
+  "Record": [44, 1, 100, 65, 18, 0, 0, 129],
+  "Action": [1, 0, 0, 0, 56, 0, 0, 41, 0, 0, 9, 17, 16, 0],
+  "Words": {
+    "Name": "Suffocate",
+    "Description": "Inflicts the target with a lethal status. A copy of the original Assassin technique."
+  }
+}

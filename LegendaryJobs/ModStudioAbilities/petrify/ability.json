@@ -1,0 +1,12 @@
+{
+  "Format": "Mod Studio ability",
+  "Version": 1,
+  "Name": "Petrify",
+  "Like": 181,
+  "Record": [100, 0, 100, 65, 34, 0, 0, 128],
+  "Action": [6, 0, 0, 0, 56, 0, 0, 83, 0, 0, 0, 16, 16, 0],
+  "Words": {
+    "Name": "Petrify",
+    "Description": "Petrifies the target. A copy of the original Assassin technique."
+  }
+}
