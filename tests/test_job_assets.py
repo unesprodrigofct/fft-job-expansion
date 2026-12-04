@@ -48,6 +48,27 @@ class JobAssetTests(unittest.TestCase):
                     self.assertGreaterEqual(len(palettes), 1)
                     self.assertTrue(all(len(palette) == 16 for palette in palettes))
 
+    def test_assassin_custom_abilities_have_jp_costs(self):
+        root = ROOT.parent / "ModStudioAbilities"
+        expected = {
+            "Petrify": (181, 100),
+            "Shadowbind": (182, 200),
+            "Suffocate": (183, 300),
+            "Ultima": (154, 400),
+            "Charm": (201, 500),
+        }
+        job = json.loads((ROOT / "assassin" / "job.json").read_text(encoding="utf-8-sig"))
+        self.assertEqual(list(expected), job["Skillset"]["Actions"])
+        for name, (source_id, cost) in expected.items():
+            with self.subTest(ability=name):
+                data = json.loads((root / name.lower() / "ability.json").read_text(encoding="utf-8-sig"))
+                self.assertEqual("Mod Studio ability", data["Format"])
+                self.assertEqual(name, data["Name"])
+                self.assertEqual(source_id, data["Like"])
+                self.assertEqual(8, len(data["Record"]))
+                self.assertEqual([cost & 0xFF, cost >> 8], data["Record"][:2])
+                self.assertEqual(14, len(data["Action"]))
+
 
 if __name__ == "__main__":
     unittest.main()
