@@ -60,12 +60,8 @@
   },
   "Needs": [
     {
-      "Job": 76,
-      "Level": 8
-    },
-    {
-      "Job": 86,
-      "Level": 8
+      "Job": 74,
+      "Level": 1
     }
   ],
   "Skillset": {
@@ -290,6 +286,10 @@
     "Frames": {
       "Man": 1,
       "Woman": 1
+    },
+    "Portraits": {
+      "Man": ["fft_job_expansion_divine_knight_original_loffrey_uitx"],
+      "Woman": ["fft_job_expansion_divine_knight_original_meliadoul_uitx"]
     }
   }
 }

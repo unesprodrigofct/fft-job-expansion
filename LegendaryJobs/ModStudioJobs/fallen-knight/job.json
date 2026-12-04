@@ -1,0 +1,37 @@
+{
+  "Format": "Mod Studio job",
+  "Version": 2,
+  "Name": "Fallen Knight",
+  "Like": 76,
+  "Record": [0, 0, 0, 0, 0, 0, 0, 0, 0, 152, 0, 27, 127, 0, 10, 120, 15, 80, 100, 100, 40, 120, 50, 80, 3, 3, 10, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "Words": {
+    "Name": "Fallen Knight",
+    "Description": "A dark knight who drains enemies with the Fell Sword."
+  },
+  "Needs": [{"Job": 74, "Level": 1}],
+  "Skillset": {
+    "Like": 7,
+    "Actions": [165, 164],
+    "Others": [436, 460, 478, 479, 463, 486],
+    "Words": {
+      "Name": "Fell Sword",
+      "Description": "Dark sword techniques that drain an enemy's HP or MP."
+    }
+  },
+  "Look": {
+    "Like": 76,
+    "Colors": {
+      "Man": [["#000000", "#282820", "#E0D8A8", "#262429", "#3B383E", "#5A555D", "#827984", "#491D24", "#86313B", "#C05655", "#484838", "#807058", "#B8A898", "#905028", "#C88058", "#F8B890"]],
+      "Woman": [["#000000", "#282820", "#E8D0A8", "#262329", "#3B363C", "#5A5058", "#842832", "#C05050", "#241F25", "#3D343C", "#61535C", "#684018", "#E8A048", "#A06028", "#C88058", "#F8B890"]]
+    },
+    "Textures": {
+      "Man": ["man_upper.bin", "man_lower.bin"],
+      "Woman": ["woman_upper.bin", "woman_lower.bin"]
+    },
+    "Frames": {"Man": 1, "Woman": 1},
+    "Portraits": {
+      "Man": ["fft_job_expansion_fallen_knight_original_gaffgarion_uitx"],
+      "Woman": ["fft_job_expansion_generated_balmafula_uitx"]
+    }
+  }
+}

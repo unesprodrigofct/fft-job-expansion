@@ -60,12 +60,8 @@
   },
   "Needs": [
     {
-      "Job": 76,
-      "Level": 8
-    },
-    {
-      "Job": 79,
-      "Level": 8
+      "Job": 74,
+      "Level": 1
     }
   ],
   "Skillset": {

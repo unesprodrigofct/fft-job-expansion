@@ -2,7 +2,7 @@
 
 A single *Final Fantasy Tactics: The Ivalice Chronicles* mod bringing selected legendary jobs to generic units.
 
-The planned roster is Holy Knight, Divine Knight, Skyseer (female), Netherseer (male), Fallen Knight, and Assassin. The existing package contains all except Fallen Knight; Assassin is a testing prototype, and the gender restrictions and in-game artwork still need implementation and validation.
+The planned roster is Holy Knight, Divine Knight, Skyseer, Fallen Knight, and Assassin. All five have prototype job definitions with temporary Squire level 1 unlocks for testing. Skyseer uses Rapha's appearance for women and Marach's for men, with the same Sky Mantra command. Artwork and gameplay still need in-game validation.
 
 ## Repository layout
 

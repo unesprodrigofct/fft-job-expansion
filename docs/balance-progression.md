@@ -78,11 +78,9 @@ Balance review notes:
 - **Skyseer (Special Jobs):** White Mage Lv. 8 + Time Mage Lv. 8 + Mystic Lv. 8. Keep this as a top-tier unlock candidate: Sky Mantra costs no MP, ignores Faith, and cannot be reflected. Its number of strikes is random (with 5–6 most likely), but strikes are biased toward the center tile, so multiple hits can stack on one target; evaluate it as high-variance burst, not simply unreliable damage.
 - **Player observation:** Holy Breath on Dragonkin has reportedly landed 6–8 hits of roughly 200 damage on one target. Use this as a warning that multi-hit concentration can greatly out-damage ordinary abilities; verify exact behavior in The Ivalice Chronicles and compare Sky Mantra against it during balance testing.
 - **Skyseer build synergy:** Unlike Dragonkin's reported instant Holy Breath, Sky Mantra has a casting time and can be interrupted by Silence while charging. However, a generic mage can pair Sky Mantra with Summoner or another MP-intensive secondary command, then continue attacking after MP runs out. Treat this flexibility and its strong magick scaling as part of Skyseer's power budget, not just its stand-alone job stats.
-- **Netherseer (Special Jobs):** Black Mage Lv. 8 + Time Mage Lv. 8 + Summoner Lv. 8. It resembles Skyseer but is Faith-dependent; the wiki reports The Ivalice Chronicles changes the usual low-Faith interaction, so confirm the game's actual formula before balancing. Its multi-hit attacks can likewise concentrate on one target.
-- **Netherseer (Special Jobs):** Black Mage Lv. 8 + Time Mage Lv. 8 + Summoner Lv. 8.
 
 These are proposed design requirements, not canonical game unlock conditions. They remain subject to wiki research, checking that prerequisite job levels are achievable for generic units in the target build, and the planned balance review. Requirements for other jobs remain undecided.
 
 ## Special-job balance philosophy
 
-Preserve the distinctive strength of jobs such as Skyseer and Netherseer rather than weakening them or making their unlocks easy. Their proposed high-level recipes are intentional; players who want a different balance can adjust their own local configuration.
+Preserve the distinctive strength of Skyseer rather than weakening it or making its final unlock easy. Its proposed high-level recipe is intentional; players who want a different balance can adjust their own local configuration.

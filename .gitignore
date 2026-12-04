@@ -11,3 +11,7 @@
 # Local build/package outputs
 publish/
 artifacts/
+
+# Python cache files
+__pycache__/
+*.py[cod]
