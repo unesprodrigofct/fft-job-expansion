@@ -16,9 +16,9 @@ One Reloaded-II mod for *Final Fantasy Tactics: The Ivalice Chronicles* (Enhance
 
 - Holy Knight and Divine Knight have prototype textures; their animations and portraits need further in-game validation.
 - Skyseer has prototype original-character sprites, palettes and portraits. Both presentations use Sky Mantra; all appearances need in-game validation.
-- Assassin is a prototype using Subdual Arts. Its deployable test unlock is Squire level 1; the agreed final unlock is Thief level 8 and Ninja level 8. Validate skills, art and animations in game.
-- Fallen Knight has a prototype using Gaffgarion and Balmafula sprite bases and Fell Sword. It temporarily unlocks at Squire level 1; its abilities and final requirements still need confirmation.
-- All five deployable test jobs temporarily require Squire level 1. Holy Knight's planned unlock is Knight 8 and White Mage 8; Divine Knight's is Knight 8 and Geomancer 8.
+- Assassin is a prototype using Subdual Arts. Its unlock is Thief level 8 and Ninja level 8. Validate skills, art and animations in game.
+- Fallen Knight has a prototype using Gaffgarion and Balmafula sprite bases and Fell Sword. It requires Knight 8 and Black Mage 8; its abilities still need in-game confirmation.
+- Holy Knight requires Knight 8 and White Mage 8; Divine Knight requires Knight 8 and Geomancer 8.
 - Divine Knight has prototype Loffrey and Meliadoul portraits. Assassin has an Argath portrait and an AI-generated Celia-inspired portrait; Fallen Knight has a Gaffgarion portrait and an AI-generated Balmafula-inspired portrait. The generated portraits are static. All require in-game validation.
 
 ## Requirements

@@ -8,7 +8,7 @@
     "Name": "Skyseer",
     "Description": "An assassin able to bend the laws of nature with forbidden techniques. The job command Sky Mantra allows the skyseer to perform unique attacks with an arcane power distinct from magick."
   },
-  "Needs": [{"Job": 74, "Level": 1}],
+  "Needs": [{"Job": 79, "Level": 8}, {"Job": 81, "Level": 8}, {"Job": 85, "Level": 8}],
   "Skillset": {
     "Like": 16,
     "Actions": [169, 170, 171, 172, 173, 174],

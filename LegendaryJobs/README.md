@@ -7,8 +7,8 @@ Single Reloaded-II package for the Legendary Jobs mod. The technical folder and 
 - Holy Knight
 - Divine Knight
 - Skyseer
-- Assassin (testing prototype; Squire level 1 unlock in game)
-- Fallen Knight (testing prototype; Squire level 1 unlock in game)
+- Assassin (testing prototype)
+- Fallen Knight (testing prototype)
 
 See [`../docs/spec.md`](../docs/spec.md) for shared design requirements and [`../docs/balance-progression.md`](../docs/balance-progression.md) for unlock research and balance guidance.
 
@@ -18,7 +18,7 @@ Target game: *Final Fantasy Tactics: The Ivalice Chronicles* (Enhanced).
 
 `LegendaryJobs.csproj` is the Reloaded-II package. `JobDefinitions/` holds research manifests; `ModStudioJobs/` holds the five prototype Mod Studio Framework jobs. See [`../docs/special-jobs-data-mapping.md`](../docs/special-jobs-data-mapping.md).
 
-The current assets are prototypes and need in-game review. All five jobs temporarily unlock at Squire level 1 for testing. Skyseer uses Rapha and Marach appearances with one shared Sky Mantra skillset. Assassin uses Celia's Subdual Arts; its planned requirement is Thief 8 and Ninja 8. Holy Knight and Divine Knight use original character sprite bases and adjusted palettes; their animations, portraits, and palette behavior still need testing.
+The current assets are prototypes and need in-game review. The five jobs use their agreed mod unlock requirements. Skyseer uses Rapha and Marach appearances with one shared Sky Mantra skillset. Assassin uses Celia's Subdual Arts and requires Thief 8 and Ninja 8. Fallen Knight requires Knight 8 and Black Mage 8. Holy Knight and Divine Knight use original character sprite bases and adjusted palettes; their animations, portraits, and palette behavior still need testing.
 
 ## Build for Reloaded-II
 

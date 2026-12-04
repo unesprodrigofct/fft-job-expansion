@@ -8,7 +8,7 @@
     "Name": "Assassin",
     "Description": "A stealthy fighter who employs Subdual Arts to disable and defeat foes."
   },
-  "Needs": [{"Job": 74, "Level": 1}],
+  "Needs": [{"Job": 83, "Level": 8}, {"Job": 89, "Level": 8}],
   "Skillset": {
     "Like": 7,
     "Actions": [181, 182, 183, 154, 201],

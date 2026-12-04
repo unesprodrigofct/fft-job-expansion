@@ -32,5 +32,5 @@
       "evidenceNote": "Provisional Assassin/Subdual Arts candidate from the supplied game data; verify in game."
     }
   ],
-  "dataEvidence": "JobData.xml and JobCommandData.xml. Squire level 1 is temporary for testing; the agreed final requirement is Thief level 8 plus Ninja level 8."
+  "dataEvidence": "JobData.xml and JobCommandData.xml. The agreed requirement is Thief level 8 plus Ninja level 8."
 }

@@ -13,16 +13,24 @@ JOBS = {
     "holy-knight",
     "skyseer",
 }
+NEEDS = {
+    "assassin": [(83, 8), (89, 8)],
+    "divine-knight": [(76, 8), (86, 8)],
+    "fallen-knight": [(76, 8), (80, 8)],
+    "holy-knight": [(76, 8), (79, 8)],
+    "skyseer": [(79, 8), (81, 8), (85, 8)],
+}
 
 
 class JobAssetTests(unittest.TestCase):
-    def test_current_job_set_and_temporary_unlocks(self):
+    def test_current_job_set_and_unlocks(self):
         actual = {p.parent.name for p in ROOT.glob("*/job.json")}
         self.assertEqual(JOBS, actual)
         for job in sorted(JOBS):
             with self.subTest(job=job):
                 data = json.loads((ROOT / job / "job.json").read_text(encoding="utf-8-sig"))
-                self.assertEqual([{"Job": 74, "Level": 1}], data["Needs"])
+                expected = [{"Job": number, "Level": level} for number, level in NEEDS[job]]
+                self.assertEqual(expected, data["Needs"])
                 record = data["Record"]
                 self.assertEqual(49, len(record))
                 self.assertTrue(all(isinstance(value, int) and 0 <= value <= 255 for value in record))

@@ -13,7 +13,10 @@
     {"id": 463, "name": "JP Boost"}
   ],
   "movementAbilities": [{"id": 486, "name": "Movement +1"}],
-  "unlockRequirements": [],
+  "unlockRequirements": [
+    {"job": "Knight", "jobLevel": 8},
+    {"job": "Black Mage", "jobLevel": 8}
+  ],
   "targetJobRecords": [
     {
       "jobId": 17,
@@ -26,5 +29,5 @@
       "evidenceNote": "Fell Knight record and Fell Sword command from the supplied reference data; verify in the target build."
     }
   ],
-  "dataEvidence": "JobData.xml and JobCommandData.xml. Final unlock requirements are undecided; the deployable test job temporarily uses Squire level 1."
+  "dataEvidence": "JobData.xml and JobCommandData.xml. The agreed mod unlock requirement is Knight level 8 plus Black Mage level 8."
 }
