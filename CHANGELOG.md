@@ -1,0 +1,19 @@
+# Changelog
+
+## [0.1.1] - 2026-12-04
+
+### Added
+- Framework-defined Assassin ability copies with custom JP learning costs:
+  - Petrify — 100 JP
+  - Shadowbind — 200 JP
+  - Suffocate — 300 JP
+  - Ultima — 400 JP
+  - Charm — 500 JP
+- Preserved the original abilities' effects while assigning the mod-specific learning costs.
+
+## [0.1.0] - 2026-12-03
+
+### Added
+- Holy Knight, Divine Knight, Skyseer, Fallen Knight, and Assassin jobs for generic units.
+- Adapted original game sprites and dialogue portraits for the new jobs.
+- Custom job unlock requirements documented in the README.

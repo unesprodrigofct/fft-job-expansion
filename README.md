@@ -20,6 +20,7 @@ The requirements and abilities are configured but still need validation in the t
 
 ## Repository layout
 
+- `CHANGELOG.md` — release history.
 - `docs/spec.md` — project scope, class roster, and shared design requirements.
 - `docs/balance-progression.md` — research and methodology for class unlock requirements and balance.
 - `docs/wiki-research.md` — preliminary job wiki research and version-specific cautions.
