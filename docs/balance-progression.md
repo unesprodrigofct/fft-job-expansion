@@ -75,7 +75,7 @@ Balance review notes:
 
 - **Holy Knight (Special Jobs):** Job Level 8 Knight + Job Level 8 White Mage. This is the currently agreed starting requirement.
 - **Divine Knight (Special Jobs):** Knight Lv. 8 + Geomancer Lv. 8.
-- **Skyseer (Special Jobs):** White Mage Lv. 8 + Time Mage Lv. 8 + Mystic Lv. 8. Keep this as a top-tier unlock candidate: Sky Mantra costs no MP, ignores Faith, and cannot be reflected. Its number of strikes is random (with 5–6 most likely), but strikes are biased toward the center tile, so multiple hits can stack on one target; evaluate it as high-variance burst, not simply unreliable damage.
+- **Skyseer:** Time Mage Lv. 8 + Mystic Lv. 8. Keep this as a top-tier unlock candidate: Sky Mantra costs no MP, ignores Faith, and cannot be reflected. Its number of strikes is random (with 5–6 most likely), but strikes are biased toward the center tile, so multiple hits can stack on one target; evaluate it as high-variance burst, not simply unreliable damage.
 - **Player observation:** Holy Breath on Dragonkin has reportedly landed 6–8 hits of roughly 200 damage on one target. Use this as a warning that multi-hit concentration can greatly out-damage ordinary abilities; verify exact behavior in The Ivalice Chronicles and compare Sky Mantra against it during balance testing.
 - **Skyseer build synergy:** Unlike Dragonkin's reported instant Holy Breath, Sky Mantra has a casting time and can be interrupted by Silence while charging. However, a generic mage can pair Sky Mantra with Summoner or another MP-intensive secondary command, then continue attacking after MP runs out. Treat this flexibility and its strong magick scaling as part of Skyseer's power budget, not just its stand-alone job stats.
 

@@ -12,7 +12,7 @@ Each job is available to generic units after **the same unit** meets all of its 
 | --- | --- | --- |
 | **Holy Knight** | Holy Sword | Knight Lv. 8 + White Mage Lv. 8 |
 | **Divine Knight** | Unyielding Blade | Knight Lv. 8 + Geomancer Lv. 8 |
-| **Skyseer** | Sky Mantra | White Mage Lv. 8 + Time Mage Lv. 8 + Mystic Lv. 8 |
+| **Skyseer** | Sky Mantra | Time Mage Lv. 8 + Mystic Lv. 8 |
 | **Fallen Knight** | Fell Sword | Knight Lv. 8 + Black Mage Lv. 8 |
 | **Assassin** | Subdual Arts | Thief Lv. 8 + Ninja Lv. 8 |
 

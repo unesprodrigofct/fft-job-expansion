@@ -37,10 +37,6 @@
   ],
   "unlockRequirements": [
     {
-      "job": "White Mage",
-      "jobLevel": 8
-    },
-    {
       "job": "Time Mage",
       "jobLevel": 8
     },
