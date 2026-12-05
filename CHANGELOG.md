@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.2] - 2026-12-05
+
+### Changed
+- Corrected the displayed job name to Fell Knight.
+- Replaced the female Fell Knight portrait with Balmafula's original NPC portrait.
+
 ## [0.1.1] - 2026-12-04
 
 ### Added
@@ -14,6 +20,6 @@
 ## [0.1.0] - 2026-12-03
 
 ### Added
-- Holy Knight, Divine Knight, Skyseer, Fallen Knight, and Assassin jobs for generic units.
+- Holy Knight, Divine Knight, Skyseer, Fell Knight, and Assassin jobs for generic units.
 - Adapted original game sprites and dialogue portraits for the new jobs.
 - Custom job unlock requirements documented in the README.
