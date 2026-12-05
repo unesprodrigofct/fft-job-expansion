@@ -10,7 +10,7 @@ The five current job manifests use schema version 2. Each `targetJobRecords` ent
 | Divine Knight | 36 → 64; 37 → 60; 42 → 67; 47 → 66 | 160–163, varying by command variant |
 | Skyseer | 25 → 45; 41 → 50 | 169–174 |
 | Assassin | 45 → 54 | 181–183, 154, 201 |
-| Fallen Knight | 17 → 39 | 165, 164 |
+| Fell Knight | 17 → 39 | 165, 164 |
 
 Holy Knight job 5 / command 29 is Delita's distinct variant and is intentionally not used for Agrias's five-ability set. The standard Holy Knight records 30/40 and 52/33 have the same five abilities; the export does not prove which character each row represents, so both are retained as candidates. Divine Knight and Skyseer rows are also kept paired as exported rather than guessing the source character for each variant.
 

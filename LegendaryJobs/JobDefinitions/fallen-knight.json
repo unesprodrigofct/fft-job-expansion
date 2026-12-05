@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "jobKey": "fallen-knight",
-  "displayName": "Fallen Knight",
+  "displayName": "Fell Knight",
   "sourceCharacter": "Gaffgarion",
   "sourceCommand": "Fell Sword",
   "abilitiesVerifiedInTargetBuild": false,

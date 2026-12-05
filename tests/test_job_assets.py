@@ -35,6 +35,26 @@ class JobAssetTests(unittest.TestCase):
                 self.assertEqual(49, len(record))
                 self.assertTrue(all(isinstance(value, int) and 0 <= value <= 255 for value in record))
 
+    def test_fell_knight_display_name(self):
+        data = json.loads((ROOT / "fallen-knight" / "job.json").read_text(encoding="utf-8-sig"))
+        definition = json.loads(
+            (ROOT.parent / "JobDefinitions" / "fallen-knight.json").read_text(encoding="utf-8-sig")
+        )
+        self.assertEqual("Fell Knight", data["Name"])
+        self.assertEqual("Fell Knight", data["Words"]["Name"])
+        self.assertEqual("Fell Knight", definition["displayName"])
+        self.assertEqual(
+            ["fft_job_expansion_fell_knight_original_balmafula_uitx"],
+            data["Look"]["Portraits"]["Woman"],
+        )
+        portrait_root = ROOT.parent / "FFTIVC" / "data" / "enhanced" / "ui" / "ffto" / "common" / "face"
+        self.assertTrue(
+            (portrait_root / "texture" / "fft_job_expansion_fell_knight_original_balmafula_uitx.tex").is_file()
+        )
+        self.assertTrue(
+            (portrait_root / "textureparts" / "fft_job_expansion_fell_knight_original_balmafula_uitx.utexpt").is_file()
+        )
+
     def test_texture_files_and_palette_structure(self):
         for job in sorted(JOBS):
             data = json.loads((ROOT / job / "job.json").read_text(encoding="utf-8-sig"))
