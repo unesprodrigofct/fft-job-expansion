@@ -68,6 +68,19 @@ class JobAssetTests(unittest.TestCase):
                     self.assertGreaterEqual(len(palettes), 1)
                     self.assertTrue(all(len(palette) == 16 for palette in palettes))
 
+    def test_job_portrait_assets_exist(self):
+        portrait_root = ROOT.parent / "FFTIVC" / "data" / "enhanced" / "ui" / "ffto" / "common" / "face"
+        references = 0
+        for job in sorted(JOBS):
+            data = json.loads((ROOT / job / "job.json").read_text(encoding="utf-8-sig"))
+            for sex, names in data["Look"]["Portraits"].items():
+                for name in names:
+                    with self.subTest(job=job, sex=sex, portrait=name):
+                        self.assertTrue((portrait_root / "texture" / f"{name}.tex").is_file())
+                        self.assertTrue((portrait_root / "textureparts" / f"{name}.utexpt").is_file())
+                        references += 1
+        self.assertEqual(10, references)
+
     def test_assassin_custom_abilities_have_jp_costs(self):
         root = ROOT.parent / "ModStudioAbilities"
         expected = {

@@ -20,6 +20,7 @@ One Reloaded-II mod for *Final Fantasy Tactics: The Ivalice Chronicles* (Enhance
 - Fell Knight has a prototype using Gaffgarion and Balmafula sprite bases and Fell Sword. It requires Knight 8 and Black Mage 8; its abilities still need in-game confirmation.
 - Holy Knight requires Knight 8 and White Mage 8; Divine Knight requires Knight 8 and Geomancer 8.
 - Divine Knight has prototype Loffrey and Meliadoul portraits. Assassin has an Argath portrait and an AI-generated Celia-inspired portrait; Fell Knight uses Gaffgarion's portrait for men and Balmafula's original NPC portrait for women. The generated Assassin portrait is static. All require in-game validation.
+- Portrait clothing and armor colors follow the corresponding male and female sprite palettes while preserving each portrait's face, skin, hair and expression.
 
 ## Requirements
 
