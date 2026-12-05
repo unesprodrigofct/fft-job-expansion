@@ -5,6 +5,7 @@
 ### Changed
 - Corrected the displayed job name to Fell Knight.
 - Replaced the female Fell Knight portrait with Balmafula's original NPC portrait.
+- Aligned portrait clothing and armor colors with the corresponding male and female job sprite palettes.
 
 ## [0.1.1] - 2026-12-04
 
