@@ -95,6 +95,12 @@ class JobAssetTests(unittest.TestCase):
         self.assertEqual(["#885818", "#A07028", "#E8B040"], job["Look"]["Colors"]["Man"][0][10:13])
         self.assertEqual(["#684828", "#C87020", "#E0A038"], job["Look"]["Colors"]["Woman"][0][10:13])
 
+    def test_skyseer_female_palette_is_gray_with_blue_accents(self):
+        job = json.loads((ROOT / "skyseer" / "job.json").read_text(encoding="utf-8-sig"))
+        palette = job["Look"]["Colors"]["Woman"][0]
+        self.assertEqual(["#A8ADB3", "#315E8C", "#505860", "#818991", "#C3C7CC"], palette[2:7])
+        self.assertEqual(["#20395A", "#416C9B", "#81A7CE"], palette[7:10])
+
     def test_assassin_custom_abilities_have_jp_costs(self):
         root = ROOT.parent / "ModStudioAbilities"
         expected = {
