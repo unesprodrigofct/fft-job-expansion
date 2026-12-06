@@ -10,7 +10,7 @@ One Reloaded-II mod for *Final Fantasy Tactics: The Ivalice Chronicles* (Enhance
 | Divine Knight | Male and female | Loffrey and Meliadoul bases, red and gold |
 | Skyseer | Male and female | Marach base, brown and gray; Rapha base, blue and white |
 | Fell Knight | Male and female | Gaffgarion and Balmafula bases, black and red |
-| Assassin | Male and female | Argath and Celia bases, black clothes and dark hair |
+| Assassin | Male and female | Argath and Celia bases, dark clothes with original warm hair colors |
 
 ## Current status
 
@@ -19,8 +19,9 @@ One Reloaded-II mod for *Final Fantasy Tactics: The Ivalice Chronicles* (Enhance
 - Assassin is a prototype using Subdual Arts. Its unlock is Thief level 8 and Ninja level 8. Validate skills, art and animations in game.
 - Fell Knight has a prototype using Gaffgarion and Balmafula sprite bases and Fell Sword. It requires Knight 8 and Black Mage 8; its abilities still need in-game confirmation.
 - Holy Knight requires Knight 8 and White Mage 8; Divine Knight requires Knight 8 and Geomancer 8.
-- Divine Knight has prototype Loffrey and Meliadoul portraits. Assassin has an Argath portrait and an AI-generated Celia-inspired portrait; Fell Knight uses Gaffgarion's portrait for men and Balmafula's original NPC portrait for women. The generated Assassin portrait is static. All require in-game validation.
+- Divine Knight has prototype Loffrey and Meliadoul portraits. Assassin uses Argath's original portrait for men and the original Dancer portrait used by Celia for women; Fell Knight uses Gaffgarion's portrait for men and Balmafula's original NPC portrait for women. All require in-game validation.
 - Portrait clothing and armor colors follow the corresponding male and female sprite palettes while preserving each portrait's face, skin, hair and expression.
+- Assassin palette slots used by hair retain the original Argath and Dancer colors while the clothing slots remain dark.
 
 ## Requirements
 

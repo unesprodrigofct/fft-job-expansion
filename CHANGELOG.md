@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.4] - 2026-12-06
+
+### Changed
+- Replaced the generated female Assassin portrait with the original Dancer portrait used for Celia.
+- Restored the warm Argath and Dancer hair colors while keeping the Assassin clothing palettes dark.
+
 ## [0.1.2] - 2026-12-05
 
 ### Changed
