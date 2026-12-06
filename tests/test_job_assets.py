@@ -81,6 +81,20 @@ class JobAssetTests(unittest.TestCase):
                         references += 1
         self.assertEqual(10, references)
 
+    def test_assassin_uses_original_dancer_portrait_for_celia(self):
+        job = json.loads((ROOT / "assassin" / "job.json").read_text(encoding="utf-8-sig"))
+        portrait = "fft_job_expansion_assassin_original_dancer_uitx"
+        self.assertEqual([portrait], job["Look"]["Portraits"]["Woman"])
+        portrait_root = ROOT.parent / "FFTIVC" / "data" / "enhanced" / "ui" / "ffto" / "common" / "face"
+        self.assertTrue((portrait_root / "texture" / f"{portrait}.tex").is_file())
+        self.assertTrue((portrait_root / "textureparts" / f"{portrait}.utexpt").is_file())
+        self.assertTrue((ROOT.parents[1] / "assets" / "portraits" / "assassin-celia-original-dancer.png").is_file())
+
+    def test_assassin_hair_colors_stay_warm(self):
+        job = json.loads((ROOT / "assassin" / "job.json").read_text(encoding="utf-8-sig"))
+        self.assertEqual(["#885818", "#A07028", "#E8B040"], job["Look"]["Colors"]["Man"][0][10:13])
+        self.assertEqual(["#684828", "#C87020", "#E0A038"], job["Look"]["Colors"]["Woman"][0][10:13])
+
     def test_assassin_custom_abilities_have_jp_costs(self):
         root = ROOT.parent / "ModStudioAbilities"
         expected = {

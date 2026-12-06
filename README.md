@@ -27,7 +27,7 @@ The requirements and abilities are configured but still need validation in the t
 - `docs/compatibility.md` — compatibility notes (historical multi-package plan).
 - `docs/software-architecture.md` — modular-monolith boundaries, adapters, and implementation sequence.
 - `docs/example-mod-analysis.md` — notes from the `FFTGenericJobs` reference project.
-- `assets/portraits/` — generated source images for the Celia- and Balmafula-inspired dialogue portraits.
+- `assets/portraits/` — source images for original and custom dialogue portraits.
 - `LegendaryJobs/` — the Legendary Jobs package.
 - `tools/` — development utilities, if needed.
 
