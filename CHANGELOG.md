@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.1.5] - 2026-12-06
+
+### Changed
+- Recolored the female Skyseer's clothing to gray and changed the red accents to blue.
+
 ## [0.1.4] - 2026-12-06
 
 ### Changed
