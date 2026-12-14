@@ -2,7 +2,7 @@
   "ModId": "fft-job-expansion.special-jobs",
   "ModName": "Legendary Jobs",
   "ModAuthor": "Unesprodrigofct",
-  "ModVersion": "0.1.4",
+  "ModVersion": "0.1.5",
   "ModDescription": "Adds generic access to special character jobs through the Mod Studio Framework.",
   "ModDll": "SpecialJobs.dll",
   "ModR2RManagedDll32": "x86/SpecialJobs.dll",

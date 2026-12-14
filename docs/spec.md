@@ -6,9 +6,9 @@ One Reloaded-II mod for *Final Fantasy Tactics: The Ivalice Chronicles* (Enhance
 
 | Job | Planned availability | Appearance |
 | --- | --- | --- |
-| Holy Knight | Male and female | Delita and Agrias bases, white and blue |
+| Holy Knight | Male and female | Delita (Chapter 2/3) sprite and portrait, Agrias base, white and blue |
 | Divine Knight | Male and female | Loffrey and Meliadoul bases, red and gold |
-| Skyseer | Male and female | Marach base, brown and gray; Rapha base, blue and white |
+| Skyseer | Male and female | Marach base, brown and gray; Rapha base, gray with blue accents |
 | Fell Knight | Male and female | Gaffgarion and Balmafula bases, black and red |
 | Assassin | Male and female | Argath and Celia bases, dark clothes with original warm hair colors |
 
