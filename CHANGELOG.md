@@ -5,6 +5,7 @@
 ### Changed
 - Recolored the female Skyseer's clothing to gray and changed the red accents to blue.
 - Switched the male Holy Knight sprite and portrait to Delita's Chapter 2/3 appearance, recoloring the portrait accents to the existing blue palette.
+- Recolored the male Holy Knight's gold armor to silver while keeping the rest of the palette unchanged.
 
 ## [0.1.4] - 2026-12-06
 
